@@ -12,4 +12,3 @@
 | LEDs / Test Load | – | 1–2 | Output verification |
 | Breadboard / PCB | – | 1 | Assembly platform |
 
-Feel free to link to sellers (AliExpress, RS, eBay, etc.).
