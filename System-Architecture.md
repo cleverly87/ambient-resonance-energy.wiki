@@ -99,13 +99,4 @@ Include per-section wiring diagrams:
 - Feedback loop path (optional)
 - Output rectifier and load
 
-These can be drawn using:
-- [Falstad](https://falstad.com/circuit/)
-- Fritzing
-- Free tools like CircuitLab or Tinkercad
 
-> If you'd like, I can generate basic diagrams for each and provide them as `.png` and `.md` snippets.
-
----
-
-Let me know when you want to build in more advanced theory (e.g., **scalar fields**, **longitudinal EM waves**, or **Casimir-like vacuum tapping**) — I can tailor content for deeper research integration.
