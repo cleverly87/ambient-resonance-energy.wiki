@@ -104,6 +104,6 @@ Key elements in such a setup might include:
 
 ---
 
-📁 _You can find related diagrams in the [diagrams](diagrams) folder of this repository._
+📁 _You can find related diagrams in the [diagrams](https://github.com/cleverly87/ambient-resonance-energy/tree/main/diagrams) folder of this repository._
 
 💡 _Back to [Home](Home)_
