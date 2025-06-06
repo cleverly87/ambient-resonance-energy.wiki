@@ -43,8 +43,8 @@ A prototype device might consist of the following components:
    - Diode bridge + smoothing capacitors  
    - Designed to **extract** energy **without collapsing** the resonant field
 
-📌 [LC Tank Circuit](diagrams/LC Tank Circuit.png)  
-📌 [MOSFET Switching Circuit](diagrams/MOSFET Switching Circuit.png)
+📌 [LC Tank Circuit](https://github.com/cleverly87/ambient-resonance-energy/blob/main/diagrams/LC%20Tank%20Circuit.png)  
+📌 [MOSFET Switching Circuit](https://github.com/cleverly87/ambient-resonance-energy/blob/main/diagrams/MOSFET%20Switching%20Circuit.png)
 
 ---
 
@@ -72,7 +72,7 @@ Key elements in such a setup might include:
 - **Harmonic Feedback Loop** — Stabilizes resonance  
 - **Energy Extraction Coil** — Optimized winding, isolated rectification  
 
-📌 [Feedback Circuit](diagrams/Feedback Circuit.png)
+📌 [Feedback Circuit](https://github.com/cleverly87/ambient-resonance-energy/blob/main/diagrams/Feedback%20Circuit.png)
 
 ---
 
