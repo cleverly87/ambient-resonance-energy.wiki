@@ -59,6 +59,7 @@ This guide walks through assembling the Ambient Resonance Energy prototype, focu
 2. Use an inductance calculator to estimate needed turns (e.g. 150 turns ≈100 µH).  
 3. Compute capacitor value:  
    C ≈ 1 / ((2π × 7.83 Hz)² × L)
+For example, with f = 7.83 Hz and L = 100 µH → C ≈ 400 µF.
 4. Wind coils:  
 - L1 (Primary): N turns  
 - L2 (Feedback): ~20% of N, wind opposite  
